@@ -2,7 +2,6 @@ import { Heart } from "lucide-react";
 import { motion } from "framer-motion";
 
 export const Footer = () => {
-  const currentYear = new Date().getFullYear();
 
   return (
     <footer className="w-full py-8 bg-primary border-t border-highlight/10 flex flex-col items-center justify-center gap-3">
